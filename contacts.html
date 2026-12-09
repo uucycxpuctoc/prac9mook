@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты — Иван Петров</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<a class="logo" href="index.html">Иван Петров</a>
+<button class="burger" aria-label="Меню" id="burger">☰</button>
+<nav><ul class="menu" id="menu"><li><a href="index.html">Главная</a></li><li><a href="about.html">Обо мне</a></li><li><a href="skills.html">Навыки и резюме</a></li><li class="dd"><a href="projects.html">Проекты ▾</a><ul class="sub"><li><a href="projects.html#web">Веб</a></li><li><a href="projects.html#study">Учебные</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html" class=active>Контакты</a></li></ul></nav>
+</header>
+<main>
+<section class="section">
+<h1 class="reveal">Контакты</h1>
+<form class="form reveal" id="form" novalidate>
+<label for="name">Имя</label><input id="name" name="name" type="text" required>
+<label for="email">Email</label><input id="email" name="email" type="email" required>
+<label for="topic">Тема</label><select id="topic" name="topic"><option>Сотрудничество</option><option>Вопрос</option><option>Другое</option></select>
+<label for="msg">Сообщение</label><textarea id="msg" name="msg" rows="5" required></textarea>
+<label class="check"><input type="checkbox" required> Согласен на обработку данных</label>
+<button class="btn" type="submit">Отправить сообщение</button>
+<p id="status" role="status"></p>
+</form>
+<ul class="list reveal"><li>Email: ivan@example.com</li><li>GitHub: github.com/ivan-petrov</li></ul>
+</section>
+</main>
+<footer class="footer"><p>© 2026 Иван Петров. Практическая работа № 9.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Главная — Иван Петров</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<a class="logo" href="index.html">Иван Петров</a>
+<button class="burger" aria-label="Меню" id="burger">☰</button>
+<nav><ul class="menu" id="menu"><li><a href="index.html" class=active>Главная</a></li><li><a href="about.html">Обо мне</a></li><li><a href="skills.html">Навыки и резюме</a></li><li class="dd"><a href="projects.html">Проекты ▾</a><ul class="sub"><li><a href="projects.html#web">Веб</a></li><li><a href="projects.html#study">Учебные</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-text reveal">
+<h1>Привет, я Иван — начинающий веб-разработчик</h1>
+<p>Верстаю адаптивные сайты на HTML, CSS и JavaScript. Здесь собраны мои навыки, резюме и учебные проекты.</p>
+<a class="btn" href="contacts.html">Написать мне</a>
+<a class="btn btn-outline" href="projects.html">Смотреть проекты</a>
+</div>
+<img class="hero-img reveal" src="img/avatar.svg" alt="Портрет автора">
+</section>
+<section class="section">
+<h2 class="reveal">Лучшие работы</h2>
+<div class="slider reveal" id="slider">
+<div class="slides">
+<div class="slide"><img src="img/p1.svg" alt="Проект 1"><p>Сайт-визитка с адаптивной сеткой</p></div>
+<div class="slide"><img src="img/p2.svg" alt="Проект 2"><p>Страница с формой и валидацией</p></div>
+<div class="slide"><img src="img/p3.svg" alt="Проект 3"><p>Галерея с модальным окном</p></div>
+</div>
+<button class="prev" aria-label="Назад">‹</button><button class="next" aria-label="Вперёд">›</button>
+</div>
+</section>
+</main>
+<footer class="footer"><p>© 2026 Иван Петров. Практическая работа № 9.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

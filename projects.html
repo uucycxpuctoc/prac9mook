@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проекты — Иван Петров</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+<a class="logo" href="index.html">Иван Петров</a>
+<button class="burger" aria-label="Меню" id="burger">☰</button>
+<nav><ul class="menu" id="menu"><li><a href="index.html">Главная</a></li><li><a href="about.html">Обо мне</a></li><li><a href="skills.html">Навыки и резюме</a></li><li class="dd"><a href="projects.html" class=active>Проекты ▾</a><ul class="sub"><li><a href="projects.html#web">Веб</a></li><li><a href="projects.html#study">Учебные</a></li></ul></li><li><a href="gallery.html">Галерея</a></li><li><a href="contacts.html">Контакты</a></li></ul></nav>
+</header>
+<main>
+<section class="section">
+<h1 class="reveal">Проекты</h1>
+<h2 id="web" class="reveal">Веб</h2>
+<div class="grid"><article class="card reveal"><img src="img/p1.svg" alt="Проект 1"><h3>Сайт-визитка</h3><p>Одностраничный сайт с адаптивной сеткой на Grid.</p><button class="btn open-modal" data-title="Сайт-визитка" data-text="Одностраничный сайт с адаптивной сеткой на Grid.">Подробнее</button></article><article class="card reveal"><img src="img/p2.svg" alt="Проект 2"><h3>Форма обратной связи</h3><p>Форма с проверкой полей на JavaScript.</p><button class="btn open-modal" data-title="Форма обратной связи" data-text="Форма с проверкой полей на JavaScript.">Подробнее</button></article><article class="card reveal"><img src="img/p3.svg" alt="Проект 3"><h3>Фотогалерея</h3><p>Галерея изображений с увеличением по клику.</p><button class="btn open-modal" data-title="Фотогалерея" data-text="Галерея изображений с увеличением по клику.">Подробнее</button></article></div>
+<h2 id="study" class="reveal">Учебные</h2>
+<ul class="list reveal"><li>Практическая работа по HTTP-запросам (PHP)</li><li>Многостраничный сайт на HTML и CSS</li></ul>
+</section>
+<div class="modal" id="modal" hidden><div class="modal-box"><button class="close" id="close" aria-label="Закрыть">×</button><h3 id="m-title"></h3><p id="m-text"></p></div></div>
+</main>
+<footer class="footer"><p>© 2026 Иван Петров. Практическая работа № 9.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
